@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import { createTodoList, deleteTodoList, getTodoList, updateTodoList } from '../service/todoService';
 import type { Todo } from '../types/Todo';
-import TodoItem from '../components/todoItem';
+import TodoItem from '../components/TodoItem';
 import TodoForm from '../components/TodoForm';
 
 const TodoListPage = () => {
