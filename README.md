@@ -23,7 +23,7 @@
 ---
 
 ## 3. Update Todo
-**คำสั่ง:** `PUT /api/todos/:id`
+**คำสั่ง:** `PATCH /api/todos/:id`
 
 > แก้ไขข้อมูลของ Todo ตาม ID ที่ระบุ
 
@@ -52,9 +52,7 @@ API ทั้ง 4 ฟังก์ชันทำงานได้ถูกต�
 
 - สร้าง Todo (`POST`)
 - อ่าน Todo (`GET`)
-- แก้ไข Todo (`PUT`)
+- แก้ไข Todo (`PATCH`)
 - ลบ Todo (`DELETE`)
 
 ---
-
-> 💡 *หมายเหตุ:* การทดสอบทั้งหมดดำเนินการผ่าน **Postman** และเชื่อมต่อกับ Backend ที่พัฒนาโดย **Express + MongoDB**
