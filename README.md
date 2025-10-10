@@ -1,3 +1,9 @@
+# Please do this first
+1. npm install ทั้งใน folder frontend และ folder backend ก่อนนะครับ
+2. npx prisma generate ใน folder backend
+3. การรันของผมคือ frontend -> npm run dev และ backend -> npx nodemon server.js
+
+
 # 📝 TodoList API Testing (Postman)
 
 การทดสอบ API สำหรับระบบ **TodoList** ผ่าน **Postman**
