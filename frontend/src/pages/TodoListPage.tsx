@@ -57,15 +57,26 @@ const TodoListPage = () => {
     }
 
   return (
-    <div className='bg-amber-200 w-screen h-screen'>
-        <TodoForm onAdd={handleAdd}/>
-        <ul>
-            {todos.map((todo:Todo) => (
-                <TodoItem key={todo.id} item={todo} onUpdate={handleUpdate} onDelete={handleDelete}/>
-            ))}
-        </ul>
-        
-    </div>
+    <div className="bg-slate-200 min-h-screen w-screen py-6 flex flex-col items-center font-sans">
+            <div className="w-full max-w-md bg-white rounded-lg shadow-xl p-6">
+                <h1 className="text-3xl font-bold text-slate-800 text-center mb-4">
+                    My Todo List
+                </h1>
+                <TodoForm onAdd={handleAdd} />
+                <div className="mt-6">
+                    <ul className="divide-y divide-slate-200">
+                        {todos.map((todo) => (
+                            <TodoItem
+                                key={todo.id}
+                                item={todo}
+                                onUpdate={handleUpdate}
+                                onDelete={handleDelete}
+                            />
+                        ))}
+                    </ul>
+                </div>
+            </div>
+        </div>
   )
 }
 
